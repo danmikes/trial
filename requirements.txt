@@ -1,4 +1,0 @@
-# python3.9 | raspi
-flask
-gunicorn
-python-dotenv
