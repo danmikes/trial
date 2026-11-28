@@ -5,7 +5,7 @@
 - [github](https://github.com/danmikes/trial)
 
 ## Install
-- `penv`
+- `fsync`
 
 ## Router
 - [192.168.2.254](http://192.168.2.254)
@@ -13,10 +13,13 @@
 - `443 -> 77.169.29.77`
 
 ## Develop
-- `flask run`
+- `frun`
 - [view](http://localhost:5000)
 
+## Test
+- `ftest`
+
 ## Deploy
-- `git push`
+- `fpush`
 - [health](https://dmikes.duckdns.org/health)
 - [view](https://dmikes.duckdns.org)
